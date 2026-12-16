@@ -27,4 +27,4 @@ To estimate the prevalence of carbapenem-resistant infections and examine their 
 <img width="468" height="143" alt="Summary figure" src="https://github.com/user-attachments/assets/22c5da5e-ab3b-47b3-a699-cb85ee60bbba" />
 
 ## Author
-Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
+Maryam Alburai, MSc Mathematics ([github.com/mrymyosef](https://github.com/mrymyosef))
